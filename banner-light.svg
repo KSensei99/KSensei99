@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Junaid Adnan - Process Automation, BI Analytics and AI Workflows">
+  <!-- Background: Bone Paper -->
+  <rect width="1200" height="300" fill="#F2EFE9"/>
+  <!-- Outer Hairline Architectural Frame -->
+  <rect x="20" y="20" width="1160" height="260" fill="none" stroke="#0B0B0C" stroke-opacity="0.22" stroke-width="1"/>
+  <!-- Vertical Swiss Split Rule -->
+  <line x1="860" y1="20" x2="860" y2="280" stroke="#0B0B0C" stroke-opacity="0.22" stroke-width="1"/>
+  <!-- Horizontal Baseline Rule -->
+  <line x1="20" y1="224" x2="1180" y2="224" stroke="#0B0B0C" stroke-opacity="0.22" stroke-width="1"/>
+
+  <!-- Single Punchy Contrast Accent: Punk Red vertical edge bar + brutalist offset tag -->
+  <rect x="20" y="20" width="10" height="260" fill="#E11D2E"/>
+  <rect x="68" y="58" width="166" height="28" fill="#0B0B0C"/>
+  <rect x="64" y="54" width="166" height="28" fill="#E11D2E"/>
+  <text x="76" y="73" fill="#F2EFE9" font-family="'IBM Plex Mono', 'Consolas', 'Courier New', monospace" font-size="12" font-weight="700" letter-spacing="1.6">SYS // KSENSEI99</text>
+
+  <!-- Corner Registration Crosshairs (+) -->
+  <g stroke="#0B0B0C" stroke-opacity="0.55" stroke-width="1.2">
+    <line x1="1158" y1="40" x2="1170" y2="40"/><line x1="1164" y1="34" x2="1164" y2="46"/>
+    <line x1="854" y1="224" x2="866" y2="224"/><line x1="860" y1="218" x2="860" y2="230"/>
+    <line x1="1158" y1="260" x2="1170" y2="260"/><line x1="1164" y1="254" x2="1164" y2="266"/>
+  </g>
+
+  <!-- Primary Display Name -->
+  <text x="64" y="156" fill="#0B0B0C" font-family="'Impact', 'Arial Narrow', 'Franklin Gothic Heavy', 'Segoe UI', sans-serif" font-size="78" font-weight="900" letter-spacing="2">JUNAID ADNAN</text>
+  <!-- Editorial Subtitle -->
+  <text x="66" y="196" fill="#0B0B0C" fill-opacity="0.82" font-family="'IBM Plex Sans', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="500" letter-spacing="1.4">PROCESS AUTOMATION  /  BI ANALYTICS  /  AI WORKFLOWS</text>
+
+  <!-- Bottom Left Telemetry -->
+  <text x="66" y="256" fill="#0B0B0C" fill-opacity="0.68" font-family="'IBM Plex Mono', 'Consolas', 'Courier New', monospace" font-size="13" font-weight="500" letter-spacing="1.1">LAHORE, PK [UTC+5]  //  POWER BI · SQL · PYTHON · FASTAPI · N8N · RAG</text>
+
+  <!-- Right Panel: Minimal Brutalist Index Block -->
+  <text x="892" y="72" fill="#0B0B0C" fill-opacity="0.52" font-family="'IBM Plex Mono', 'Consolas', monospace" font-size="11" font-weight="700" letter-spacing="1.8">[01 / INDEX]</text>
+  <text x="892" y="110" fill="#0B0B0C" font-family="'IBM Plex Mono', 'Consolas', monospace" font-size="14" font-weight="700">DOCFLOW AI</text>
+  <text x="1032" y="110" fill="#E11D2E" font-family="'IBM Plex Mono', 'Consolas', monospace" font-size="12" font-weight="700">OCR+RAG</text>
+  <text x="892" y="138" fill="#0B0B0C" font-family="'IBM Plex Mono', 'Consolas', monospace" font-size="14" font-weight="700">EDUQUERY AI</text>
+  <text x="1032" y="138" fill="#0B0B0C" fill-opacity="0.58" font-family="'IBM Plex Mono', 'Consolas', monospace" font-size="12">NL2SQL</text>
+  <text x="892" y="166" fill="#0B0B0C" font-family="'IBM Plex Mono', 'Consolas', monospace" font-size="14" font-weight="700">GIKI PROCURE</text>
+  <text x="1032" y="166" fill="#0B0B0C" fill-opacity="0.58" font-family="'IBM Plex Mono', 'Consolas', monospace" font-size="12">ERP/PG</text>
+  <text x="892" y="194" fill="#0B0B0C" font-family="'IBM Plex Mono', 'Consolas', monospace" font-size="14" font-weight="700">FLEETIQ BI</text>
+  <text x="1032" y="194" fill="#0B0B0C" fill-opacity="0.58" font-family="'IBM Plex Mono', 'Consolas', monospace" font-size="12">DAX/KPI</text>
+
+  <!-- Right Panel Bottom Status -->
+  <rect x="892" y="241" width="10" height="10" fill="#E11D2E"/>
+  <text x="912" y="252" fill="#0B0B0C" font-family="'IBM Plex Mono', 'Consolas', monospace" font-size="12" font-weight="700" letter-spacing="1.2">OPEN FOR WORK · 2027</text>
+</svg>
