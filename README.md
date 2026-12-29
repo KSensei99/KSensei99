@@ -4,8 +4,7 @@
   <img alt="Junaid Adnan - Process Automation, BI Analytics and AI Workflows" src="./banner-dark.svg" width="100%">
 </picture>
 
-**Business Analytics graduate building practical BI reporting, SQL data models, and governed AI automation workflows.**
-Former Technical Support Analyst for **Compass (via Ibex)** supporting **2,000+ US real estate agents** on Business Tracker, Listing Data, and Transactions. Based in Lahore, Pakistan (`UTC+5`).
+**I turn messy business operations into automated workflows, clean SQL models, and decision-grade BI. Building governed AI pipelines (FastAPI, n8n, Qdrant, Ollama), multi-stage procurement systems (PostgreSQL), and financial dashboards (Power BI, DAX, Python). Based in Lahore, Pakistan (UTC+5).
 
 ---
 
