@@ -4,7 +4,8 @@
   <img alt="Junaid Adnan - Process Automation, BI Analytics and AI Workflows" src="./banner-dark.svg" width="100%">
 </picture>
 
-I turn messy business operations into automated workflows, clean SQL models, and decision-grade BI. Building governed AI pipelines (FastAPI, n8n, Qdrant, Ollama), multi-stage procurement systems (PostgreSQL), and financial dashboards (Power BI, DAX, Python). Based in Lahore, Pakistan (UTC+5).
+**I turn messy business operations into automated workflows, clean SQL models, and decision-grade BI.**
+Building governed AI pipelines (`FastAPI`, `n8n`, `Qdrant`, `Ollama`), multi-stage procurement systems (`PostgreSQL`), and financial dashboards (`Power BI`, `DAX`, `Python`). Based in Lahore, Pakistan (`UTC+5`).
 
 ---
 
